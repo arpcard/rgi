@@ -190,11 +190,11 @@ The following conda command will install all RGI dependencies (listed below):
 - `pyahocorasick 1.1.7+ <https://pypi.org/project/pyahocorasick/>`_
 - `OligoArrayAux 3.8 <http://unafold.rna.albany.edu/?q=DINAMelt/OligoArrayAux>`_
 - `samtools 1.22.1 <https://github.com/samtools/samtools>`_
-- `bamtools 2.5.2 <https://github.com/pezmaster31/bamtools>`_
+- `bamtools 2.5.3 <https://github.com/pezmaster31/bamtools>`_
 - `bedtools 2.31.1 <https://github.com/arq5x/bedtools2>`_
 - `Jellyfish 2.2.10 <https://github.com/gmarcais/Jellyfish>`_
 - `Bowtie2 2.5.4 <http://bowtie-bio.sourceforge.net/bowtie2/index.shtml>`_
-- `BWA 0.7.18 <https://github.com/lh3/bwa>`_
+- `BWA 0.7.19 <https://github.com/lh3/bwa>`_
 - `KMA 1.6.10 <https://bitbucket.org/genomicepidemiology/kma/src/master>`_
 
 
