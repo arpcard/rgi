@@ -23,6 +23,16 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3
+
+    - name: Install build tools
+      run: sudo apt-get -qq install -y g++ make
+
+    - name: Set up CMake
+      uses: jwlawson/actions-setup-cmake@v2
+      with:
+        cmake-version: '4.5.1'
+    - run: cmake --version
+
     - name: Install dependencies
       run: |
 
@@ -30,7 +40,6 @@ jobs:
         sudo apt-get -qq update
         sudo apt-get -qq install -y prodigal tree
         sudo apt-get -qq install -y libtbb-dev libbz2-dev liblzma-dev
-        sudo apt-get -qq install -y cmake g++ make
 
         echo "install blast ..."
         wget --quiet http://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/${BLAST_VERSION}/ncbi-blast-${BLAST_VERSION}+-x64-linux.tar.gz
@@ -61,9 +70,9 @@ jobs:
         pushd samtools-1.21 && ./configure --enable-silent-rules && make --quiet && sudo mv samtools /usr/bin && popd
 
         echo "install bamtools ..."
-        wget --quiet https://github.com/pezmaster31/bamtools/archive/v2.5.2.tar.gz
-        tar xzf v2.5.2.tar.gz
-        pushd bamtools-2.5.2/ && mkdir build && cd build && cmake .. && make --quiet && sudo make install --quiet && popd
+        wget --quiet https://github.com/pezmaster31/bamtools/archive/v2.5.3.tar.gz
+        tar xzf v2.5.3.tar.gz
+        pushd bamtools-2.5.3/ && mkdir build && cd build && cmake .. && make --quiet && sudo make install --quiet && popd
 
         echo "install bedtools ..."
         wget --quiet https://github.com/arq5x/bedtools2/releases/download/v2.31.1/bedtools-2.31.1.tar.gz
