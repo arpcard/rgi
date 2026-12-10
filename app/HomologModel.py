@@ -129,6 +129,7 @@ class Homolog(BaseModel):
                                     ppinsidedict = {}
                                     ppinsidedict["type_match"] = "Perfect"
                                     ppinsidedict["ast_source"] = ""
+                                    ppinsidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                     ppinsidedict["model_id"] = modelID
                                     ppinsidedict["orf_strand"] = self.extract_nth_bar(
                                         orfInfo.decode(), 0)
@@ -215,6 +216,7 @@ class Homolog(BaseModel):
                                     insidedict = {}
                                     insidedict["type_match"] = "Strict"
                                     insidedict["ast_source"] = ""
+                                    insidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                     insidedict["orf_strand"] = self.extract_nth_bar(
                                         orfInfo.decode(), 0)
                                     insidedict["orf_start"] = self.extract_nth_bar(
@@ -302,6 +304,7 @@ class Homolog(BaseModel):
                                     linsidedict = {}
                                     linsidedict["type_match"] = "Loose"
                                     linsidedict["ast_source"] = ""
+                                    linsidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                     linsidedict["orf_strand"] = self.extract_nth_bar(
                                         orfInfo.decode(), 0)
                                     linsidedict["orf_start"] = self.extract_nth_bar(

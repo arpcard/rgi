@@ -90,7 +90,8 @@ class ConvertJsonToTSV(object):
                                  "Hit_Start",
                                  "Hit_End",
                                  "Antibiotic",
-                                 "AST_Source"])
+                                 "AST_Source",
+                                 "CARD_short_name"])
 
                 if os.path.isfile(self.filepath):
                     with open(self.filepath) as rgi_file:
@@ -298,7 +299,9 @@ class ConvertJsonToTSV(object):
                                                                  ]["hit_end"],
                                                    ordered_categories_list[3],
                                                    rgi_data[hsp][ordered[0]
-                                                                 ]["ast_source"]
+                                                                 ]["ast_source"],
+                                                   rgi_data[hsp][ordered[0]
+                                                                 ]["CARD_short_name"]
                                                    ]
                             for key, value in match_dict.items():
                                 writer.writerow(value)
@@ -384,7 +387,9 @@ class ConvertJsonToTSV(object):
                                                                  ]["hit_end"],
                                                    ordered_categories_list[3],
                                                    rgi_data[hsp][ordered[0]
-                                                                 ]["ast_source"]
+                                                                 ]["ast_source"],
+                                                   rgi_data[hsp][ordered[0]
+                                                                 ]["CARD_short_name"]
                                                    ]
 
                             for key, value in match_dict.items():
@@ -447,6 +452,13 @@ class ConvertJsonToTSV(object):
         h["Percentage Length of Reference Sequence"] = "Percentage Length of Reference Sequence"
         h["ID"] = "HSP identifier (internal to RGI)"
         h["Model_ID"] = "CARD detection model id"
+        h["Nudged"] = "TRUE = Hit nudged from Loose to Strict"
+        h["Note"] = "Reason for nudge or other notes"
+        h["Hit_Start"] = "Start co-ordinate for HSP in CARD reference"
+        h["Hit_End"] = "End co-ordinate for HSP in CARD reference"
+        h["Antibiotic"] = "ARO Categorization"
+        h["AST_Source"] = "Source of antibiotic susceptibility data (mutation-associated resistance only)"
+        h["CARD_short_name"] = "A CARD-specific abbreviation for AMR gene names associated with Antibiotic Resistance Ontology terms, often not based on the literature."
 
         print("\n")
         print("COLUMN", "\t\t\t", "HELP_MESSAGE")

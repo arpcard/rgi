@@ -147,6 +147,7 @@ class Rrna(BaseModel):
                                                 sinsidedict["type_match"] = "Strict"
                                                 sinsidedict["ast_source"] = self.get_ast_source(
                                                     json_data[model_id], eachs)
+                                                sinsidedict["CARD_short_name"] = json_data[model_id]["CARD_short_name"]
                                                 sinsidedict["snp"] = eachs
                                                 sinsidedict["query_snp"] = query_snps
                                                 sinsidedict["orf_strand"] = strand
@@ -213,6 +214,7 @@ class Rrna(BaseModel):
                                                 slinsidedict["type_match"] = "Loose"
                                                 slinsidedict["ast_source"] = self.get_ast_source(
                                                     json_data[model_id], eachs)
+                                                slinsidedict["CARD_short_name"] = json_data[model_id]["CARD_short_name"]
                                                 slinsidedict["snp"] = eachs
                                                 slinsidedict["query_snp"] = query_snps
                                                 slinsidedict["orf_strand"] = strand

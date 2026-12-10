@@ -147,6 +147,7 @@ class Overexpression(BaseModel):
                                     ppinsidedict = {}
                                     ppinsidedict["type_match"] = "Perfect"
                                     ppinsidedict["ast_source"] = ""
+                                    ppinsidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                     ppinsidedict["model_id"] = modelID
                                     ppinsidedict["orf_strand"] = self.extract_nth_bar(
                                         orfInfo, 0)
@@ -252,6 +253,7 @@ class Overexpression(BaseModel):
                                                 sinsidedict["type_match"] = "Strict"
                                                 sinsidedict["ast_source"] = self.get_ast_source(
                                                     json_data[modelID], eachs)
+                                                sinsidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                                 sinsidedict["orf_strand"] = self.extract_nth_bar(
                                                     orfInfo.decode(), 0)
                                                 sinsidedict["orf_start"] = self.extract_nth_bar(
@@ -341,6 +343,7 @@ class Overexpression(BaseModel):
                                             insidedict = {}
                                             insidedict["type_match"] = "Strict"
                                             insidedict["ast_source"] = ""
+                                            insidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                             insidedict["orf_strand"] = self.extract_nth_bar(
                                                 orfInfo.decode(), 0)
                                             insidedict["orf_start"] = self.extract_nth_bar(
@@ -428,6 +431,7 @@ class Overexpression(BaseModel):
                                     linsidedict = {}
                                     linsidedict["type_match"] = "Loose"
                                     linsidedict["ast_source"] = ""
+                                    linsidedict["CARD_short_name"] = json_data[modelID]["CARD_short_name"]
                                     linsidedict["orf_strand"] = self.extract_nth_bar(
                                         orfInfo.decode(), 0)
                                     linsidedict["orf_start"] = self.extract_nth_bar(
