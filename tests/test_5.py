@@ -57,7 +57,7 @@ def check_gene(gene):
         return False
 
 
-def _test_rgi_bwt_bwa(rgi):
+def test_rgi_bwt_bwa(rgi):
     read_one = "10_R1.fastq.gz"
     read_two = "10_R2.fastq.gz"
     filename = "output_bwt"
@@ -72,7 +72,7 @@ def _test_rgi_bwt_bwa(rgi):
     assert check_gene(gene) == True
 
 
-def test_rgi_bwt_bwa_single(rgi):
+def _test_rgi_bwt_bwa_single(rgi):
     read_one = "10_R1.fastq.gz"
     filename = "output_bwt_bwa_single"
     output_file = os.path.join(
