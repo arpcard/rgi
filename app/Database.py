@@ -208,8 +208,9 @@ class Database(object):
                                 if snpList:
                                     for seq in j[i]['model_sequences']['sequence']:
                                         if j[i]['model_sequences']['sequence'][seq]['dna_sequence']['strand'] == "-":
+                                            # minus strand: write the reverse complement (complement alone is neither strand read 5'->3')
                                             basecomplement = self.complementary_strand(
-                                                j[i]['model_sequences']['sequence'][seq]['dna_sequence']['sequence'])
+                                                j[i]['model_sequences']['sequence'][seq]['dna_sequence']['sequence'])[::-1]
 
                                             fout.write('>%s_%s | model_type_id: 40295 | pass_bit_score: %s | SNP: %s | %s\n'
                                                        % (i, seq, pass_bit_score, ','.join(snpList), j[i]['ARO_name']))
