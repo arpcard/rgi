@@ -14,10 +14,12 @@ diamond --version
 samtools --version
 bamtools --version
 bedtools --version
-# bwa
 jellyfish --version
 kma -v
 prodigal -v
+
+echo "=================================== CHECK BWA VERSION ==================================="
+bwa
 
 echo "=================================== RGI EXECUTABLE LOCATION ==================================="
 which rgi

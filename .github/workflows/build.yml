@@ -110,6 +110,8 @@ jobs:
           kma -v
           rgi main --version
           prodigal -v
+          echo "====== bwa version"
+          bwa
     - name: Test with pytest
       run: |
         bash test.sh
