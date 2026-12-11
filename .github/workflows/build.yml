@@ -111,7 +111,7 @@ jobs:
           rgi main --version
           prodigal -v
           echo "====== bwa version"
-          bwa
+          bwa 2>&1 | grep -i "Version" || true
     - name: Test with pytest
       run: |
         bash test.sh

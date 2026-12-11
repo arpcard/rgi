@@ -19,7 +19,7 @@ kma -v
 prodigal -v
 
 echo "=================================== CHECK BWA VERSION ==================================="
-bwa
+bwa 2>&1 | grep -i "Version" || true
 
 echo "=================================== RGI EXECUTABLE LOCATION ==================================="
 which rgi
