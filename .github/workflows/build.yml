@@ -57,9 +57,9 @@ jobs:
         sudo mv diamond /usr/bin
 
         echo "install bwa ..."
-        wget --quiet https://github.com/lh3/bwa/archive/refs/tags/v0.7.19.tar.gz
-        tar xzf v0.7.19.tar.gz
-        pushd bwa-0.7.19 && make --quiet && sudo mv bwa /usr/bin && popd
+        wget --quiet https://github.com/lh3/bwa/archive/refs/tags/v0.7.18.tar.gz
+        tar xzf v0.7.18.tar.gz
+        pushd bwa-0.7.18 && make --quiet && sudo mv bwa /usr/bin && popd
 
         echo "install jellyfish ..."
         wget --quiet https://github.com/gmarcais/Jellyfish/releases/download/v2.2.10/jellyfish-linux
