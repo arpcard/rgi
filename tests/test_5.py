@@ -28,7 +28,7 @@ def run_rgi(rgi, read_one, read_two, aligner, threads, output_file):
         '--aligner', aligner,
         '--threads', threads,
         '--output_file', output_file,
-        '--clean',
+        # '--clean',
         '--debug'
     ]))
 
@@ -40,7 +40,7 @@ def run_rgi_single(rgi, read_one, aligner, threads, output_file):
         '--aligner', aligner,
         '--threads', threads,
         '--output_file', output_file,
-        '--clean',
+        # '--clean',
         '--debug'
     ]))
 
