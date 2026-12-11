@@ -194,7 +194,7 @@ The following conda command will install all RGI dependencies (listed below):
 - `bedtools 2.31.1 <https://github.com/arq5x/bedtools2>`_
 - `Jellyfish 2.2.10 <https://github.com/gmarcais/Jellyfish>`_
 - `Bowtie2 2.5.4 <http://bowtie-bio.sourceforge.net/bowtie2/index.shtml>`_
-- `BWA 0.7.19 <https://github.com/lh3/bwa>`_
+- `BWA 0.7.18 <https://github.com/lh3/bwa>`_
 - `KMA 1.6.10 <https://bitbucket.org/genomicepidemiology/kma/src/master>`_
 
 
