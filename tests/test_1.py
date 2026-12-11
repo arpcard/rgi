@@ -7,7 +7,11 @@ from app.MainBase import MainBase
 inputs = "inputs/"
 outputs = "outputs/"
 alignment_tool = "diamond"
-working_directory = os.getcwd()
+# Get the full path to the script file
+script_path = os.path.abspath(__file__)
+# Get the directory containing the script
+script_dir = os.path.dirname(script_path)
+working_directory = script_dir
 
 # Run all tests with
 # pytest test_1.py -v -rxs --color=auto --durations=0

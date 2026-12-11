@@ -97,8 +97,8 @@ pushd tests
 echo `pwd`
 tree -L 2
 #pytest test_1.py -v -rxs --color=auto --durations=0 -k "protein"
-# pytest --capture=fd -v -rxs
-pytest --capture=tee-sys
+pytest --capture=fd -v -rxs
+# pytest --capture=tee-sys
 popd
 
 echo "=================================== DONE ==================================="
